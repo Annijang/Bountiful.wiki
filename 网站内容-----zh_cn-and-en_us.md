@@ -785,7 +785,7 @@ Note that `forbids` key accepts only an array of object with the keys `type` and
 
 注意：一个悬赏只能设置一个`forbids`，请不要设置多个`type`和`content`，并且在`forbids`列表中不允许添加其他的键。
 
-## Entry Types
+## Entry Types（条目类型）
 
 ### Item Entries (`ITEM`) 物品条目（`ITEM`）
 
